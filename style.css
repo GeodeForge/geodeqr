@@ -39,7 +39,7 @@ textarea{min-height:78px;resize:vertical}
 .sub{color:var(--muted);margin:0 0 18px;max-width:62ch}
 
 .gen{display:grid;grid-template-columns:minmax(250px,2fr) 3fr;gap:18px;align-items:start}
-@media(max-width:760px){.gen{grid-template-columns:1fr}}
+@media(max-width:760px){.gen{grid-template-columns:minmax(0,1fr)}}
 .pane{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
 .preview{display:flex;flex-direction:column;gap:10px;align-items:stretch}
 
@@ -94,6 +94,8 @@ canvas{width:100%;max-width:330px;height:auto;display:block;image-rendering:auto
 .sharemenu a,.sharemenu button{border:0;background:none;text-align:start;cursor:pointer;
            padding:7px 10px;border-radius:7px;font-size:13px;color:var(--text);
            text-decoration:none}
+@media(max-width:480px){.dlrow{flex-wrap:wrap}.dlbox{flex:1 1 100%;box-sizing:border-box}
+  .sharemenu{inset-inline-end:auto;inset-inline-start:0}}
 .sharemenu a:hover,.sharemenu button:hover{background:#3a2d5a}
 .advrow{display:flex;gap:10px}
 .advrow button{padding:8px 14px;line-height:1.6}
